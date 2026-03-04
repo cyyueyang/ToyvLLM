@@ -13,7 +13,7 @@ class SiluAndMut(nn.Module):
 
 if __name__ == '__main__':
     layer = SiluAndMut().cuda(0)
-    input_tensor = torch.randn(8, 4000, 4000).to(layer.device)
+    input_tensor = torch.randn(8, 4000, 4000).cuda(0)
 
     for _ in range(10):
         _ = layer(input_tensor)
